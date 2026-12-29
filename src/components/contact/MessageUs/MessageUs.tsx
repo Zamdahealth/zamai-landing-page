@@ -108,7 +108,7 @@ const MessageUs = () => {
   console.log("RESPONSE DATA:", error?.response?.data);
   console.log("STATUS:", error?.response?.status);
 
-  toast.error("Failed to send message.");
+  toast.error(error?.response?.data?.message || "Failed to send message.");
 } finally {
   setLoading(false);
 }}
