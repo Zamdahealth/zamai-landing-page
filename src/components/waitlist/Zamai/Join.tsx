@@ -83,7 +83,7 @@ const Join = () => {
       console.log("STATUS:", error?.response?.status);
 
       toast.error(
-        "Unable to submit the form. Please try again."
+        error?.response?.data?.message || "Unable to submit the form. Please try again."
       );
     } finally {
       setLoading(false);
